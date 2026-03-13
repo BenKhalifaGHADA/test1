@@ -76,7 +76,7 @@ xapi-dashboard/
 3. Select the `backend/` folder
 4. Add environment variables:
    ```
-   GROQ_API_KEY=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
+   GROQ_API_KEY=
    GROQ_MODEL=llama-3.3-70b-versatile
    LRS_URL=http://trax-lrs.railway.internal:8080/xapi
    LRS_USER=admin
